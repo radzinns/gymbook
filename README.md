@@ -12,3 +12,10 @@ A gym fitness class booking system built with Laravel.
 ## Login Credentials
 - Admin: admin@gym.com / password
 - Member: member@gym.com / password
+
+## Setup
+1. Clone the repository
+2. Run composer install
+3. Configure .env file
+4. Run php artisan migrate --seed
+5. Run php artisan serve
